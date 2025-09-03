@@ -1,4 +1,3 @@
-# Usage
 ![Usage](_content/user_interface.png)
 
 1.  Update Baldrick
